@@ -134,4 +134,6 @@ blogr-landing-page/
 - **Icons**: Custom SVG illustrations and icons
 - **Inspiration**: Modern web design trends and best practices
 
-# Blogr-Landing-Page
+## Author
+
+- Frontend Mentor - [@Ayokanmi-Adejola](https://www.frontendmentor.io/profile/Ayokanmi-Adejola)
